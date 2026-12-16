@@ -4,10 +4,6 @@ on:
   # If you want to run this workflow manually.
   workflow_dispatch:
 
-  # Run every saturday at 8:00
-  schedule:
-    - cron: '0 8 * * 6'
-
 jobs:
   upgrade:
     environment: main
